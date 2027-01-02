@@ -1,0 +1,23 @@
+{
+  "version": "v1.3.39",
+  "fileName": "LuaTuning_v1.3.39_Windows_VST3.zip",
+  "downloadUrl": "./downloads/LuaTuning_v1.3.39_Windows_VST3.zip",
+  "sizeBytes": 2692829,
+  "publishedAt": "2027-01-01T18:25:11Z",
+  "platforms": {
+    "windows": {
+      "fileName": "LuaTuning_v1.3.39_Windows_VST3.zip",
+      "downloadUrl": "./downloads/LuaTuning_v1.3.39_Windows_VST3.zip",
+      "sizeBytes": 2692829,
+      "label": "Windows 64-bit",
+      "format": "VST3 ARA2 & Insert"
+    },
+    "macos": {
+      "fileName": "LuaTuning_v1.3.39_macOS_Universal_VST3_AU.zip",
+      "downloadUrl": "./downloads/LuaTuning_v1.3.39_macOS_Universal_VST3_AU.zip",
+      "sizeBytes": 7128093,
+      "label": "macOS 11+ (M1–M4 & Intel)",
+      "format": "VST3 + AU (Universal)"
+    }
+  }
+}
